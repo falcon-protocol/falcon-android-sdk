@@ -1,0 +1,115 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "us.falconlabs",
+    "module": "falcon",
+    "version": "1.5.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "falcon-1.5.0.aar",
+          "url": "falcon-1.5.0.aar",
+          "size": 96984,
+          "sha512": "906892e30510627f51d5403f4ae79de068f52361f60e3b15431fbe1c5644f954c579a0781f17a771d93acac2c764dc1dc78895ca91d86f5033d21243d941666c",
+          "sha256": "0819b17dfa0fd595421dad6adca833437717a42b22359e4c5cf04b18a21fa512",
+          "sha1": "f19953c1db1adbe60811053985b7786dc6fb7850",
+          "md5": "dee90edd92c3f57b99896170c0cba39e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.16.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.03.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "falcon-1.5.0.aar",
+          "url": "falcon-1.5.0.aar",
+          "size": 96984,
+          "sha512": "906892e30510627f51d5403f4ae79de068f52361f60e3b15431fbe1c5644f954c579a0781f17a771d93acac2c764dc1dc78895ca91d86f5033d21243d941666c",
+          "sha256": "0819b17dfa0fd595421dad6adca833437717a42b22359e4c5cf04b18a21fa512",
+          "sha1": "f19953c1db1adbe60811053985b7786dc6fb7850",
+          "md5": "dee90edd92c3f57b99896170c0cba39e"
+        }
+      ]
+    }
+  ]
+}
